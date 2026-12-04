@@ -12,11 +12,11 @@ Work in progress...
       <br>
       <!-- * -->
       <div align="center">
-        <img width="95" src="https://github.com/user-attachments/assets/9931fab7-e557-4709-8919-a3031155c47d" title="Still Warm Coffee" /> <!-->　　<!--><!-->　　<!--><!-->　　<!--> <br>
+        <img width="95" src="https://github.com/user-attachments/assets/9931fab7-e557-4709-8919-a3031155c47d" title="Still Warm Coffee" /> <!-->　　<!--><!-->　　<!--><!-->　　<!-->
       </div>
       <!-- * -->
       <div align="center">
-        <a href="https://lobotomycorp.atabook.org"><img width="100" src="https://github.com/user-attachments/assets/89d2c371-8bcb-4c02-a53c-1be640de5c0c" title="Nominate" /></a>
+        <br> <a href="https://lobotomycorp.atabook.org"><img width="100" src="https://github.com/user-attachments/assets/89d2c371-8bcb-4c02-a53c-1be640de5c0c" title="Nominate" /></a>
         <br> <a href="https://forms.gle/h7HHBP93pSUzXnHQ7"><img width="100" src="https://github.com/user-attachments/assets/47fb331e-d9a3-43fa-b6a8-cd583afa3c69" title="Report" /></a>
       </div>
       <!-- * -->
