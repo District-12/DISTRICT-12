@@ -2,6 +2,12 @@
 Work in progress...
 <br> expect some changes
 
+<p align="right">
+  <img width="200" src="https://github.com/user-attachments/assets/5709890d-3b19-4280-98b7-63e12370e83b" title="Welcome!" />
+  <br> ${\color{#ffffa1}{\textsf{to District 12,}}}$ <bold> ${\color{#ffffa1}{\textsf{Lobotomy Corporation.}}}$ </bold>
+  <br> <br> <i> ${\color{#fc3a3a}{\textsf{FACE THE FEAR, BUILD THE FUTURE}}}$ </i>
+</p>
+<br> <br>
 <div align="center">
   <table align="left">
     <!-- exclusion -->
