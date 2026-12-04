@@ -24,7 +24,7 @@ regarding "vibecoded" issues:
 <!-- INTRO & QUOTE -->
 <p align="right">
   <!-- * -->
-  <img width="160" src="https://github.com/user-attachments/assets/5709890d-3b19-4280-98b7-63e12370e83b" title="Welcome!" />
+  <img width="200" src="https://github.com/user-attachments/assets/5709890d-3b19-4280-98b7-63e12370e83b" title="Welcome!" />
   <!-- * -->
   <br> ${\color{#ffffa1}{\textsf{to District 12,}}}$ <bold> ${\color{#ffffa1}{\textsf{Lobotomy Corporation.}}}$ </bold>
   ${\color{#ffffa1}{\textsf{Lobotomy Corporation is a newly established}}}$
@@ -41,7 +41,7 @@ regarding "vibecoded" issues:
 <!-- TABLE & FAVICON -->
 <div align="left">
     <!-- * -->
-    <img width="225" src="https://github.com/user-attachments/assets/07b11cce-ad63-4810-a6a6-0866350fecd1" />
+    <img width="210" src="https://github.com/user-attachments/assets/07b11cce-ad63-4810-a6a6-0866350fecd1" />
     <!-- * -->
 </div>
 <div align="center">
