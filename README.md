@@ -24,7 +24,7 @@ regarding "vibecoded" issues:
 <!-- INTRO & QUOTE -->
 <p align="right">
   <!-- * -->
-  <img width="200" src="https://github.com/user-attachments/assets/5709890d-3b19-4280-98b7-63e12370e83b" title="Welcome!" />
+  <img width="190" src="https://github.com/user-attachments/assets/5709890d-3b19-4280-98b7-63e12370e83b" title="Welcome!" />
   <!-- * -->
   <br> ${\color{#ffffa1}{\textsf{to District 12,}}}$ <bold> ${\color{#ffffa1}{\textsf{Lobotomy Corporation.}}}$ </bold>
   ${\color{#ffffa1}{\textsf{Lobotomy Corporation is a newly established}}}$
