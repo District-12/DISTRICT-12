@@ -33,13 +33,14 @@
   <br> 
   <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This nomination account uses the basis}}}$ ${\color{#fc3a3a}{\textsf{"First come, first serve".}}}$
   <br>
-  <!-->　　<!--> ${\color{#fc3a3a}{\textsf{(Don't cry if the character you want to nominate yourself is taken)}}}$
-  <br>
   <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s) from problematic media is not welcomed.}}}$
   <br>
   <!-->　　<!--> ${\color{#ffffa1}{\textsf{3: Seen a nominated person who is confirmed problematic?}}}$ ${\color{#fc3a3a}{\textsf{Report now.}}}$
   <br>
-  <!-->　　<!--> ${\color{#ffffa1}{\textsf{Report forms soon...}}}$
+  <!-->　　<!--> ${\color{#ffffa1}{\textsf{4: We only accept}}}$ ${\color{#fc3a3a}{\textsf{one GitHub user per-person.}}}$
   <br>
+  <!-->　　<!--> ${\color{#ffffa1}{\textsf{5: Rules of the report form will be different apart from this page's.}}}$
+  <br>
+  <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: N/A}}}$
 </p>
 <!-->
