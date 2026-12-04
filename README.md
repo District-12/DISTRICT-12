@@ -44,3 +44,5 @@
   <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: N/A}}}$
 </p>
 <!-->
+
+<img width="596" alt="Dance_1_iwannago" src="https://github.com/user-attachments/assets/5fc7d2b9-dd3a-4854-9f47-ab1970046bbe" />
