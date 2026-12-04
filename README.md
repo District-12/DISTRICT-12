@@ -2,16 +2,26 @@
 Work in progress...
 <br> expect some changes
 
+<!-- INTRO & QUOTE -->
 <p align="right">
+  <!-- * -->
   <img width="200" src="https://github.com/user-attachments/assets/5709890d-3b19-4280-98b7-63e12370e83b" title="Welcome!" />
-  <br> ${\color{#ffffa1}{\textsf{to District 12,}}}$ <bold> ${\color{#ffffa1}{\textsf{Lobotomy Corporation.}}}$ </bold> 
+  <!-- * -->
+  <br> ${\color{#ffffa1}{\textsf{to District 12,}}}$ <bold> ${\color{#ffffa1}{\textsf{Lobotomy Corporation.}}}$ </bold>
   ${\color{#ffffa1}{\textsf{Lobotomy Corporation is a newly established}}}$
+  <!-- * -->
   <br> ${\color{#ffffa1}{\textsf{energy company that isolates Abnormalities and extracts an infinite amount of energy}}}$
+  <!-- * -->
   <br> ${\color{#ffffa1}{\textsf{from them by using independently developed technology, or so it seems on the outside.}}}$
+  <!-- * -->
   <br> <br> ${\color{#ffffa1}{\textsf{Join us in the corporation, and witness the true reality with}}}$ ${\color{#fc3a3a}{\textsf{YOUR}}}$ ${\color{#ffffa1}{\textsf{own eyes.}}}$
+  <!-- * -->
   <br> <br> <i> ${\color{#fc3a3a}{\textsf{FACE THE FEAR, BUILD THE FUTURE}}}$ </i>
+  <!-- * -->
 </p>
+<!-- ENd -->
 <br> <br>
+<!-- TABLE -->
 <div align="center">
   <table align="left">
     <!-- exclusion -->
@@ -19,6 +29,12 @@ Work in progress...
     </tr>
     <!-- exclusion -->
     <td>
+      <!-- * -->
+      <!--
+      <div align="center">
+        <img width="210" src="https://github.com/user-attachments/assets/1c550614-d543-4ce9-9fe9-5e1ff073bec8" />
+      </div>
+      -->
       <br>
       <!-- * -->
       <div align="center">
@@ -34,6 +50,7 @@ Work in progress...
     </td>
   </table>
 </div>
+<!-- ENd -->
 <!-- GUIDELINES SECTION -->
 <p align="left">
   <br>
@@ -53,4 +70,4 @@ Work in progress...
   <br>
   <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: N/A}}}$
 </p>
-<!-->
+<!-- ENd -->
