@@ -38,11 +38,13 @@ regarding "vibecoded" issues:
   <br> <br> <i> ${\color{#fc3a3a}{\textsf{FACE THE FEAR, BUILD THE FUTURE}}}$ </i>
   <!-- * -->
 </p>
-<!-- ENd -->
-<br> <br>
-<!-- TABLE -->
+<!-- END -->
+<br>
+<!-- TABLE & FAVICON -->
 <div align="left">
+    <!-- * -->
     <img width="225" src="https://github.com/user-attachments/assets/07b11cce-ad63-4810-a6a6-0866350fecd1" />
+    <!-- * -->
 </div>
 <div align="center">
   <table align="left">
