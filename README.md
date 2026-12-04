@@ -41,6 +41,9 @@ regarding "vibecoded" issues:
 <!-- ENd -->
 <br> <br>
 <!-- TABLE -->
+<div align="left">
+    <img width="225" src="https://github.com/user-attachments/assets/07b11cce-ad63-4810-a6a6-0866350fecd1" />
+</div>
 <div align="center">
   <table align="left">
     <!-- exclusion -->
