@@ -1,7 +1,26 @@
-> [!NOTE]
-Work in progress...
-<br> expect some changes
+<!--
+disclaimer:
+    hello!
+    
+    yes, you can take inspiration or fork this repository,
+    but do star this repository if you are taking inspirations -
+    - off mine or you have forked this repository
+    
+    ---
+    
+regarding "vibecoded" issues:
+    hello!
 
+    its me again, bozo. this repositorys syntax is not vibecoded -
+    - ive been accused multiple times because "its almost impossible
+    to do" which is wrong. i spend my time learning on these coding -
+    languages whenever i have the time of it. i take tips & tricks -
+    - from typically blogs (example: reddit.com)
+
+    made by @68state / @injectine
+
+--->
+<!-- main markdown -->
 <!-- INTRO & QUOTE -->
 <p align="right">
   <!-- * -->
