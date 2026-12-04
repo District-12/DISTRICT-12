@@ -1,7 +1,6 @@
 > [!NOTE]
 Work in progress...
 <br> expect some changes
-<img width="210" alt="Work_Process_01" src="https://github.com/user-attachments/assets/7168972a-94c5-4eb3-a52a-aaef860bf169" />
 
 <div align="center">
   <table align="left">
