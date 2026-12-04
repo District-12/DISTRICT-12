@@ -3,5 +3,5 @@
 </p>
 <p align="center">
   ${\color{#ffffa1}{\textsf{Work in progress...}}}$
-  <br> ${\color{#ffffa1}{\textsf{expect some changed}}}$
+  <br> ${\color{#ffffa1}{\textsf{expect some changes}}}$
 </p>
