@@ -35,8 +35,6 @@ regarding "vibecoded" issues:
   <!-- * -->
   <br> <br> ${\color{#ffffa1}{\textsf{Join us in the corporation, and witness the true reality with}}}$ ${\color{#fc3a3a}{\textsf{YOUR}}}$ ${\color{#ffffa1}{\textsf{own eyes.}}}$
   <!-- * -->
-  <br> <br> <i> ${\color{#fc3a3a}{\textsf{FACE THE FEAR, BUILD THE FUTURE}}}$ </i>
-  <!-- * -->
 </p>
 <!-- END -->
 <br>
