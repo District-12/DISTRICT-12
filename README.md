@@ -2,8 +2,8 @@
   ${\color{#ffffa1}{\textsf{Work in progress...}}}$
   <br> ${\color{#ffffa1}{\textsf{expect some changes}}}$
 </p>
-<div align="left">
-  <table>
+<div align="center">
+  <table align="left">
     <!-- exclusion -->
     <tr>
     </tr>
@@ -16,11 +16,29 @@
       </div>
       <!-- * -->
       <p align="center">
-        <a href="https://lobotomycorp.atabook.org">Nominate</a>
-        <br> report (upcoming)
+        <br>
+        <a href="https://lobotomycorp.atabook.org"><img width="100" src="https://github.com/user-attachments/assets/89d2c371-8bcb-4c02-a53c-1be640de5c0c" /></a>
       </p>
       <!-- * -->
       <br>
     </td>
   </table>
 </div>
+<!-- GUIDELINES SECTION -->
+<p align="left">
+  <br>
+  <!-->　　<!-->
+  <img width="200" src="https://github.com/user-attachments/assets/cf8eb140-b3c8-4d10-8c01-cec8188a5788" title="GUIDELINES" />
+  <br> 
+  <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This nomination account uses the basis}}}$ ${\color{#fc3a3a}{\textsf{"First come, first serve".}}}$
+  <br>
+  <!-->　　<!--> ${\color{#fc3a3a}{\textsf{(Don't cry if the character you want to nominate yourself is taken)}}}$
+  <br>
+  <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s) from problematic media is not welcomed.}}}$
+  <br>
+  <!-->　　<!--> ${\color{#ffffa1}{\textsf{3: Seen a nominated person who is confirmed problematic?}}}$ ${\color{#fc3a3a}{\textsf{Report now.}}}$
+  <br>
+  <!-->　　<!--> ${\color{#ffffa1}{\textsf{Report forms soon...}}}$
+  <br>
+</p>
+<!-->
