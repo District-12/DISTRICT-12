@@ -90,6 +90,6 @@ regarding "vibecoded" issues:
     <br>
     <!-->　　<!--> ${\color{#ffffa1}{\textsf{5: Rules of the report form will be different apart from this page's.}}}$
     <br>
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't steal our layout design! Inspirations are completely fine.}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't steal our layout design! Stay original, guest.}}}$
 </p>
 <!-- ENd -->
