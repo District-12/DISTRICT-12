@@ -41,7 +41,7 @@ regarding "vibecoded" issues:
 <!-- TABLE & FAVICON -->
 <div align="left">
     <!-- * -->
-    <img width="205" src="https://github.com/user-attachments/assets/c7b6ec58-a6b1-4d3d-86d0-9db417c64928" />
+    <img width="195" src="https://github.com/user-attachments/assets/c7b6ec58-a6b1-4d3d-86d0-9db417c64928" />
     <!-- * -->
 </div>
 <div align="center">
