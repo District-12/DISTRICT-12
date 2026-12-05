@@ -75,21 +75,21 @@ regarding "vibecoded" issues:
 <!-- ENd -->
 <!-- GUIDELINES SECTION -->
 <p align="left">
-  <br>
-  <!-->　　<!-->
-  <img width="200" src="https://github.com/user-attachments/assets/cf8eb140-b3c8-4d10-8c01-cec8188a5788" title="GUIDELINES" />
-  <img width="50" src="https://github.com/user-attachments/assets/d34074af-11bb-46ba-abd7-c721d6f533fe" align="right" />
-  <br> 
-  <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This nomination account uses the basis}}}$ ${\color{#fc3a3a}{\textsf{"First come, first serve".}}}$
-  <br>
-  <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s) from problematic media is not welcomed.}}}$
-  <br>
-  <!-->　　<!--> ${\color{#ffffa1}{\textsf{3: Seen a nominated person who is confirmed problematic?}}}$ ${\color{#fc3a3a}{\textsf{Report now.}}}$
-  <br>
-  <!-->　　<!--> ${\color{#ffffa1}{\textsf{4: We only accept}}}$ ${\color{#fc3a3a}{\textsf{one GitHub user per-person.}}}$
-  <br>
-  <!-->　　<!--> ${\color{#ffffa1}{\textsf{5: Rules of the report form will be different apart from this page's.}}}$
-  <br>
-  <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: N/A}}}$
+    <br>
+    <!-->　　<!-->
+    <img width="200" src="https://github.com/user-attachments/assets/cf8eb140-b3c8-4d10-8c01-cec8188a5788" title="GUIDELINES" />
+    <img width="50" src="https://github.com/user-attachments/assets/d34074af-11bb-46ba-abd7-c721d6f533fe" align="right" />
+    <br> 
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This nomination account uses the basis}}}$ ${\color{#fc3a3a}{\textsf{"First come, first serve".}}}$
+    <br>
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s) from problematic media is not welcomed.}}}$
+    <br>
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{3: Seen a nominated person who is confirmed problematic?}}}$ ${\color{#fc3a3a}{\textsf{Report now.}}}$
+    <br>
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{4: We only accept}}}$ ${\color{#fc3a3a}{\textsf{one GitHub user per-person.}}}$
+    <br>
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{5: Rules of the report form will be different apart from this page's.}}}$
+    <br>
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't steal our layout design! Inspirations are completely fine.}}}$
 </p>
 <!-- ENd -->
