@@ -41,7 +41,7 @@ regarding "vibecoded" issues:
 <!-- TABLE & FAVICON -->
 <div align="left">
     <!-- * -->
-    <img width="210" src="https://github.com/user-attachments/assets/07b11cce-ad63-4810-a6a6-0866350fecd1" />
+    <img width="190" src="https://github.com/user-attachments/assets/c7b6ec58-a6b1-4d3d-86d0-9db417c64928" />
     <!-- * -->
 </div>
 <div align="center">
@@ -60,7 +60,7 @@ regarding "vibecoded" issues:
       <br>
       <!-- * -->
       <div align="center">
-        <img width="95" src="https://github.com/user-attachments/assets/9931fab7-e557-4709-8919-a3031155c47d" title="Still Warm Coffee" /> <!-->　　<!--><!-->　　<!--><!-->　　<!-->
+        <img width="135" src="https://github.com/user-attachments/assets/e6b2bb09-e8cf-4b8d-a1cf-7b6edb5462ac" title="Lobotomy Corp.'s Manual book" /> <!-->　 　<!-->
       </div>
       <!-- * -->
       <div align="center">
