@@ -26,14 +26,14 @@ regarding "vibecoded" issues:
   <!-- * -->
   <img width="200" src="https://github.com/user-attachments/assets/5709890d-3b19-4280-98b7-63e12370e83b" title="Welcome!" />
   <!-- * -->
-  <br> ${\color{#ffffa1}{\textsf{to District 12,}}}$ <bold> ${\color{#ffffa1}{\textsf{Lobotomy Corporation.}}}$ </bold>
-  ${\color{#ffffa1}{\textsf{Lobotomy Corporation is a newly established}}}$
+  <br> ${\color{#ffffa1}{\textsf{to}}}$ ${\color{#ffffa1}{\textsf{District 12,}}}$ ${\color{#ffffa1}{\textsf{Lobotomy}}}$ ${\color{#ffffa1}{\textsf{Corporation.}}}$
+  ${\color{#ffffa1}{\textsf{Lobotomy}}}$ ${\color{#ffffa1}{\textsf{Corporation}}}$ ${\color{#ffffa1}{\textsf{is}}}$ ${\color{#ffffa1}{\textsf{a}}}$ ${\color{#ffffa1}{\textsf{newly}}}$ ${\color{#ffffa1}{\textsf{established}}}$
   <!-- * -->
-  <br> ${\color{#ffffa1}{\textsf{energy company that isolates Abnormalities and extracts an infinite amount of energy}}}$
+  <br> ${\color{#ffffa1}{\textsf{energy}}}$ ${\color{#ffffa1}{\textsf{company}}}$ ${\color{#ffffa1}{\textsf{that}}}$ ${\color{#ffffa1}{\textsf{isolates}}}$ ${\color{#ffffa1}{\textsf{Abnormalities}}}$ ${\color{#ffffa1}{\textsf{and}}}$ ${\color{#ffffa1}{\textsf{extracts}}}$ ${\color{#ffffa1}{\textsf{an}}}$ ${\color{#ffffa1}{\textsf{infinite}}}$ ${\color{#ffffa1}{\textsf{amount}}}$ ${\color{#ffffa1}{\textsf{of}}}$ ${\color{#ffffa1}{\textsf{energy}}}$
   <!-- * -->
-  <br> ${\color{#ffffa1}{\textsf{from them by using independently developed technology, or so it seems on the outside.}}}$
+  <br> ${\color{#ffffa1}{\textsf{from}}}$ ${\color{#ffffa1}{\textsf{them}}}$ ${\color{#ffffa1}{\textsf{by}}}$ ${\color{#ffffa1}{\textsf{using}}}$ ${\color{#ffffa1}{\textsf{independently}}}$ ${\color{#ffffa1}{\textsf{developed}}}$ ${\color{#ffffa1}{\textsf{technology,}}}$ ${\color{#ffffa1}{\textsf{or}}}$ ${\color{#ffffa1}{\textsf{so}}}$ ${\color{#ffffa1}{\textsf{it}}}$ ${\color{#ffffa1}{\textsf{seems}}}$ ${\color{#ffffa1}{\textsf{on}}}$ ${\color{#ffffa1}{\textsf{the}}}$ ${\color{#ffffa1}{\textsf{outside.}}}$
   <!-- * -->
-  <br> <br> ${\color{#ffffa1}{\textsf{Join us in the corporation, and witness the true reality with}}}$ ${\color{#fc3a3a}{\textsf{YOUR}}}$ ${\color{#ffffa1}{\textsf{own eyes.}}}$
+  <br> <br> ${\color{#ffffa1}{\textsf{Join}}}$ ${\color{#ffffa1}{\textsf{us}}}$ ${\color{#ffffa1}{\textsf{in}}}$ ${\color{#ffffa1}{\textsf{the}}}$ ${\color{#ffffa1}{\textsf{corporation,}}}$ ${\color{#ffffa1}{\textsf{and}}}$ ${\color{#ffffa1}{\textsf{witness}}}$ ${\color{#ffffa1}{\textsf{the}}}$ ${\color{#ffffa1}{\textsf{true}}}$ ${\color{#ffffa1}{\textsf{reality}}}$ ${\color{#ffffa1}{\textsf{with}}}$ ${\color{#fc3a3a}{\textsf{your}}}$ ${\color{#ffffa1}{\textsf{own}}}$ ${\color{#ffffa1}{\textsf{eyes.}}}$
   <!-- * -->
 </p>
 <!-- END -->
@@ -80,16 +80,16 @@ regarding "vibecoded" issues:
     <img width="200" src="https://github.com/user-attachments/assets/cf8eb140-b3c8-4d10-8c01-cec8188a5788" title="GUIDELINES" />
     <img width="50" src="https://github.com/user-attachments/assets/d34074af-11bb-46ba-abd7-c721d6f533fe" align="right" />
     <br> 
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This}}}$ ${\color{#ffffa1}{\textsf{nomination account uses the basis}}}$ ${\color{#fc3a3a}{\textsf{"First come, first serve".}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This}}}$ ${\color{#ffffa1}{\textsf{nomination}}}$ ${\color{#ffffa1}{\textsf{account}}}$ ${\color{#ffffa1}{\textsf{uses}}}$ ${\color{#ffffa1}{\textsf{the}}}$ ${\color{#ffffa1}{\textsf{basis}}}$ ${\color{#fc3a3a}{\textsf{"First}}}$ ${\color{#fc3a3a}{\textsf{come,}}}$ ${\color{#fc3a3a}{\textsf{first}}}$ ${\color{#fc3a3a}{\textsf{serve".}}}$
     <br>
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s) from problematic media is not welcomed.}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s)}}}$ ${\color{#ffffa1}{\textsf{from}}}$ ${\color{#ffffa1}{\textsf{problematic}}}$ ${\color{#ffffa1}{\textsf{media}}}$ ${\color{#ffffa1}{\textsf{is}}}$ ${\color{#ffffa1}{\textsf{not}}}$ ${\color{#ffffa1}{\textsf{welcomed.}}}$
     <br>
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{3: Seen a nominated person who is confirmed problematic?}}}$ ${\color{#fc3a3a}{\textsf{Report now.}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{3: Seen}}}$ ${\color{#ffffa1}{\textsf{a}}}$ ${\color{#ffffa1}{\textsf{nominated}}}$ ${\color{#ffffa1}{\textsf{person}}}$ ${\color{#ffffa1}{\textsf{who}}}$ ${\color{#ffffa1}{\textsf{is}}}$ ${\color{#ffffa1}{\textsf{confirmed}}}$ ${\color{#ffffa1}{\textsf{problematic?}}}$ ${\color{#fc3a3a}{\textsf{Purge}}}$ ${\color{#fc3a3a}{\textsf{now!}}}$
     <br>
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{4: We only accept}}}$ ${\color{#fc3a3a}{\textsf{one GitHub user per-person.}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{4: We}}}$ ${\color{#ffffa1}{\textsf{only}}}$ ${\color{#ffffa1}{\textsf{accept}}}$ ${\color{#fc3a3a}{\textsf{one}}}$ ${\color{#fc3a3a}{\textsf{GitHub}}}$ ${\color{#fc3a3a}{\textsf{user}}}$ ${\color{#fc3a3a}{\textsf{per-person.}}}$
     <br>
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{5: Rules of the report form will be different apart from this page's.}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{5: Rules}}}$ ${\color{#ffffa1}{\textsf{of the}}}$ ${\color{#ffffa1}{\textsf{purge}}}$ ${\color{#ffffa1}{\textsf{form}}}$ ${\color{#ffffa1}{\textsf{will}}}$ ${\color{#ffffa1}{\textsf{be}}}$ ${\color{#ffffa1}{\textsf{different}}}$ ${\color{#ffffa1}{\textsf{apart}}}$ ${\color{#ffffa1}{\textsf{from}}}$ ${\color{#ffffa1}{\textsf{this}}}$ ${\color{#ffffa1}{\textsf{page's.}}}$
     <br>
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't steal our layout design! Stay original, guest.}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't}}}$ ${\color{#ffffa1}{\textsf{steal}}}$ ${\color{#ffffa1}{\textsf{our}}}$ ${\color{#ffffa1}{\textsf{layout}}}$ ${\color{#ffffa1}{\textsf{design!}}}$ ${\color{#ffffa1}{\textsf{Stay}}}$ ${\color{#ffffa1}{\textsf{original,}}}$ ${\color{#ffffa1}{\textsf{guest.}}}$
 </p>
 <!-- ENd -->
