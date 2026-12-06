@@ -80,7 +80,7 @@ regarding "vibecoded" issues:
     <img width="200" src="https://github.com/user-attachments/assets/cf8eb140-b3c8-4d10-8c01-cec8188a5788" title="GUIDELINES" />
     <img width="50" src="https://github.com/user-attachments/assets/d34074af-11bb-46ba-abd7-c721d6f533fe" align="right" />
     <br> 
-    <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This nomination account uses the basis}}}$ ${\color{#fc3a3a}{\textsf{"First come, first serve".}}}$
+    <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This}}}$ ${\color{#ffffa1}{\textsf{nomination account uses the basis}}}$ ${\color{#fc3a3a}{\textsf{"First come, first serve".}}}$
     <br>
     <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s) from problematic media is not welcomed.}}}$
     <br>
