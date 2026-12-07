@@ -17,7 +17,7 @@ regarding "vibecoded" issues:
     languages whenever i have the time of it. i take tips & tricks -
     - from typically blogs (example: reddit.com)
 
-    made by @68state / @injectine
+    made by @68state, alternatively @injectine
 
 --->
 <!-- main markdown -->
@@ -45,34 +45,27 @@ regarding "vibecoded" issues:
     <!-- * -->
 </div>
 <div align="center">
-  <table align="left">
-    <!-- exclusion -->
-    <tr>
-    </tr>
-    <!-- exclusion -->
-    <td>
-      <!-- * -->
-      <!--
-      <div align="center">
-        <img width="210" src="https://github.com/user-attachments/assets/1c550614-d543-4ce9-9fe9-5e1ff073bec8" />
-      </div>
-      -->
-      <br>
-      <!-- * -->
-      <div align="center">
-        <img width="135" src="https://github.com/user-attachments/assets/e6b2bb09-e8cf-4b8d-a1cf-7b6edb5462ac" title="Lobotomy Corp.'s Manual book" /> <!-->　 　<!-->
-      </div>
-      <!-- * -->
-      <div align="center">
-        <br> <a href="https://lobotomycorp.atabook.org"><img width="100" src="https://github.com/user-attachments/assets/89d2c371-8bcb-4c02-a53c-1be640de5c0c" title="Nominate" /></a>
-        <br> <a href="https://forms.gle/h7HHBP93pSUzXnHQ7"><img width="100" src="https://github.com/user-attachments/assets/0272474a-f0d1-44a6-9495-5335bb1787f6" title="Purge" /></a>
-      </div>
-      <!-- * -->
-      <br>
-    </td>
+    <table align="left">
+        <!-- exclusion -->
+        <tr>  
+        </tr>
+        <!-- exclusion -->
+        <td>
+            <!-- * -->
+            <div align="center">
+                <img width="135" src="https://github.com/user-attachments/assets/e6b2bb09-e8cf-4b8d-a1cf-7b6edb5462ac" title="Lobotomy Corp.'s Manual book" /> <!-->　 　<!-->
+            </div>
+            <!-- * -->
+            <div align="center">
+                <br> <a href="https://lobotomycorp.atabook.org"><img width="120" src="https://github.com/user-attachments/assets/89d2c371-8bcb-4c02-a53c-1be640de5c0c" title="Nominate" /></a>
+                <br> <a href="https://forms.gle/h7HHBP93pSUzXnHQ7"><img width="120" src="https://github.com/user-attachments/assets/0272474a-f0d1-44a6-9495-5335bb1787f6" title="Purge" /></a>
+            </div>
+            <!-- * -->
+            <br>
+        </td>
   </table>
 </div>
-<!-- ENd -->
+<!-- END -->
 <!-- GUIDELINES SECTION -->
 <p align="left">
     <br>
@@ -92,4 +85,4 @@ regarding "vibecoded" issues:
     <br>
     <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't}}}$ ${\color{#ffffa1}{\textsf{steal}}}$ ${\color{#ffffa1}{\textsf{our}}}$ ${\color{#ffffa1}{\textsf{layout}}}$ ${\color{#ffffa1}{\textsf{design!}}}$ ${\color{#ffffa1}{\textsf{Stay}}}$ ${\color{#ffffa1}{\textsf{original,}}}$ ${\color{#ffffa1}{\textsf{guest.}}}$
 </p>
-<!-- ENd -->
+<!-- END -->
