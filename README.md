@@ -65,7 +65,7 @@ regarding "vibecoded" issues:
       <!-- * -->
       <div align="center">
         <br> <a href="https://lobotomycorp.atabook.org"><img width="100" src="https://github.com/user-attachments/assets/89d2c371-8bcb-4c02-a53c-1be640de5c0c" title="Nominate" /></a>
-        <br> <a href="https://forms.gle/h7HHBP93pSUzXnHQ7"><img width="100" src="https://github.com/user-attachments/assets/47fb331e-d9a3-43fa-b6a8-cd583afa3c69" title="Report" /></a>
+        <br> <a href="https://forms.gle/h7HHBP93pSUzXnHQ7"><img width="100" src="https://github.com/user-attachments/assets/0272474a-f0d1-44a6-9495-5335bb1787f6" title="Purge" /></a>
       </div>
       <!-- * -->
       <br>
