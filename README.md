@@ -53,7 +53,7 @@ regarding "vibecoded" issues:
         <td>
             <!-- * -->
             <div align="center">
-                <img width="135" src="https://github.com/user-attachments/assets/e6b2bb09-e8cf-4b8d-a1cf-7b6edb5462ac" title="Lobotomy Corp.'s Manual book" /> <!-->　 　<!-->
+                <br> <img width="135" src="https://github.com/user-attachments/assets/e6b2bb09-e8cf-4b8d-a1cf-7b6edb5462ac" title="Lobotomy Corp.'s Manual book" /> <!-->　 　<!-->
             </div>
             <!-- * -->
             <div align="center">
