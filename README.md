@@ -85,5 +85,3 @@ regarding "vibecoded" issues:
     <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't}}}$ ${\color{#ffffa1}{\textsf{steal}}}$ ${\color{#ffffa1}{\textsf{our}}}$ ${\color{#ffffa1}{\textsf{layout}}}$ ${\color{#ffffa1}{\textsf{design!}}}$ ${\color{#ffffa1}{\textsf{Stay}}}$ ${\color{#ffffa1}{\textsf{original,}}}$ ${\color{#ffffa1}{\textsf{guest.}}}$
 </p>
 <!-- END -->
-N/A
-<br> <img width="1921" src="https://github.com/user-attachments/assets/f956177d-c347-47a6-b9b5-1acd0d5fc6d5" />
