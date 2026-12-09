@@ -88,5 +88,17 @@ regarding "vibecoded" issues:
     <!-->　　<!-->
     <img width="360" src="https://github.com/user-attachments/assets/4a3674da-91d5-4138-9e86-b6c55fc15688" />
 </p>
+<div align="center">
+    <table align="right">
+        <tr>
+        </tr>
+        <td>
+            <details>
+                <summary>
+                </summary>
+            </details>
+        </td>
+    </table>
+</div>
 <!-- END -->
 <img width="1920" src="https://github.com/user-attachments/assets/48d42aa6-3c39-41b6-b189-f90cd062abb8" />
