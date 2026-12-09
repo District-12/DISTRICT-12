@@ -71,7 +71,7 @@ regarding "vibecoded" issues:
     <!-->　　<!-->
     <img width="200" src="https://github.com/user-attachments/assets/cf8eb140-b3c8-4d10-8c01-cec8188a5788" title="GUIDELINES" />
     <img width="50" src="https://github.com/user-attachments/assets/d34074af-11bb-46ba-abd7-c721d6f533fe" align="right" />
-    <br> 
+    <br>
     <!-->　　<!--> ${\color{#ffffa1}{\textsf{1: This}}}$ ${\color{#ffffa1}{\textsf{nomination}}}$ ${\color{#ffffa1}{\textsf{account}}}$ ${\color{#ffffa1}{\textsf{uses}}}$ ${\color{#ffffa1}{\textsf{the}}}$ ${\color{#ffffa1}{\textsf{basis}}}$ ${\color{#fc3a3a}{\textsf{"First}}}$ ${\color{#fc3a3a}{\textsf{come,}}}$ ${\color{#fc3a3a}{\textsf{first}}}$ ${\color{#fc3a3a}{\textsf{serve".}}}$
     <br>
     <!-->　　<!--> ${\color{#ffffa1}{\textsf{2: Character(s)}}}$ ${\color{#ffffa1}{\textsf{from}}}$ ${\color{#ffffa1}{\textsf{problematic}}}$ ${\color{#ffffa1}{\textsf{media}}}$ ${\color{#ffffa1}{\textsf{is}}}$ ${\color{#ffffa1}{\textsf{not}}}$ ${\color{#ffffa1}{\textsf{welcomed.}}}$
@@ -84,6 +84,9 @@ regarding "vibecoded" issues:
     <br>
     <!-->　　<!--> ${\color{#ffffa1}{\textsf{6: Don't}}}$ ${\color{#ffffa1}{\textsf{steal}}}$ ${\color{#ffffa1}{\textsf{our}}}$ ${\color{#ffffa1}{\textsf{layout}}}$ ${\color{#ffffa1}{\textsf{design!}}}$ ${\color{#ffffa1}{\textsf{Stay}}}$ ${\color{#ffffa1}{\textsf{original,}}}$ ${\color{#ffffa1}{\textsf{guest.}}}$
 </p>
+<p align="left">
+    <!-->　　<!-->
+    <img width="360" src="https://github.com/user-attachments/assets/4a3674da-91d5-4138-9e86-b6c55fc15688" />
+</p>
 <!-- END -->
-
 <img width="1920" src="https://github.com/user-attachments/assets/48d42aa6-3c39-41b6-b189-f90cd062abb8" />
